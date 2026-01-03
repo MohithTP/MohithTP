@@ -5,7 +5,7 @@ I'm a **3rd Year AIML Engineering Student** at **RVCE Bangalore**, an AI and IoT
 ---
 
 ### 🔭 Current Focus
-- 🏗️ Building a production-grade **YouTube Sentiment Analysis** system (check out my recent commits!).
+- 🏗️ Building a production-grade **Sentiment Analysis** system (check out my recent commits!).
 - 🤖 Researching **Deepfake Detection** and **Digital Forensics**.
 - 📈 Exploring **Agentic AI** and LLM Orchestration for personal finance.
 
@@ -32,7 +32,7 @@ I'm a **3rd Year AIML Engineering Student** at **RVCE Bangalore**, an AI and IoT
 ### 📫 Connect With Me
 - 💼 [LinkedIn](https://linkedin.com/in/mohith-t-p-01825a228/)
 - 📸 [Instagram](https://instagram.com/p_mohith/)
-- 📧 [Email](mailto:tpmohith.p@gmail.com)
+- 📧 [Email](mailto:tpmohith13@gmail.com)
 
 ---
 *“Intelligent systems are not just about the machine; they are about the impact they have on people.”* 💡

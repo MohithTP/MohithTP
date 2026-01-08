@@ -20,15 +20,6 @@ I'm a **3rd Year AIML Engineering Student** at **RVCE Bangalore**, an AI and IoT
 
 ---
 
-### 📊 My GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohithTP&show_icons=true&theme=radical" alt="Mohith's Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohithTP&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
----
-
 ### 📫 Connect With Me
 - 💼 [LinkedIn](https://linkedin.com/in/mohith-t-p-01825a228/)
 - 📸 [Instagram](https://instagram.com/p_mohith/)
